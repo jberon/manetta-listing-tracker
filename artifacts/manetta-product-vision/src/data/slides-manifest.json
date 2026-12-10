@@ -1,0 +1,137 @@
+[
+  {
+    "id": "title",
+    "position": 1,
+    "kind": "jsx",
+    "filepath": "src/pages/slides/01-title.tsx",
+    "title": "Title",
+    "description": "Manetta Listing Tracker — teardown intelligence, not another listing portal.",
+    "speakerNotes": "Set the frame: a live production tool, deliberately narrow. Blue means built, amber means the road ahead — that color code holds for the whole deck."
+  },
+  {
+    "id": "origin",
+    "position": 2,
+    "kind": "jsx",
+    "filepath": "src/pages/slides/03-origin.tsx",
+    "title": "Why this exists",
+    "description": "The founder story: two friends' daily sourcing grind became an automated decision machine.",
+    "speakerNotes": "Lead with the human story — two friends scrolling portals daily, the founder recognizing the tools were wrong for the job and building the machine. Authenticity is the asset; the only usage claimed is the two founding users."
+  },
+  {
+    "id": "problem",
+    "position": 3,
+    "kind": "jsx",
+    "filepath": "src/pages/slides/02-problem.tsx",
+    "title": "The problem",
+    "description": "Investors hunt for deals inside consumer tools built to sell dream homes.",
+    "speakerNotes": "Generalize the story from the previous slide: keep the NAR reference qualitative — everyone searches online, but the tools optimize for move-in-ready. The four pains are the daily reality of teardown sourcing."
+  },
+  {
+    "id": "product",
+    "position": 4,
+    "kind": "jsx",
+    "filepath": "src/pages/slides/04-product.tsx",
+    "title": "The product today",
+    "description": "Live dashboard: an explainable, daily-refreshed shortlist with filters, views, and profit estimates.",
+    "speakerNotes": "This is a real screenshot from the running product, taken the day the deck was built. Emphasize the opportunity reason on every card."
+  },
+  {
+    "id": "how-it-works",
+    "position": 5,
+    "kind": "jsx",
+    "filepath": "src/pages/slides/05-how-it-works.tsx",
+    "title": "How it works",
+    "description": "Sweep, score, reject, explain — from ~300 raw listings to a credible shortlist.",
+    "speakerNotes": "The rejection step is the differentiator: most tools add, this one subtracts. The 130/300 numbers are from the latest live sweep."
+  },
+  {
+    "id": "underwrite",
+    "position": 6,
+    "kind": "jsx",
+    "filepath": "src/pages/slides/06-underwrite.tsx",
+    "title": "Underwrite & collaborate",
+    "description": "Every property is a workspace: editable economics, comps, shared partner notes.",
+    "speakerNotes": "Point out the named note buttons in the screenshot — collaboration is built into the property page, not bolted on."
+  },
+  {
+    "id": "market-context",
+    "position": 7,
+    "kind": "jsx",
+    "filepath": "src/pages/slides/07-market-context.tsx",
+    "title": "Market context",
+    "description": "Town-level intelligence across all 14 markets, plus AI assistance and alerts.",
+    "speakerNotes": "Town Insights turns a raw candidate into a thesis. The 'also built in' box catches everything the three screenshots can't show."
+  },
+  {
+    "id": "technology",
+    "position": 8,
+    "kind": "jsx",
+    "filepath": "src/pages/slides/14-technology.tsx",
+    "title": "Under the hood",
+    "description": "The production stack, daily data flow, and REST API — real software, plainly explained.",
+    "speakerNotes": "Keep it plain-language for non-technical listeners: a boring, proven stack with the intelligence in the scoring/valuation logic. Be upfront that ingestion uses unofficial endpoints today — it's also on the Risks slide."
+  },
+  {
+    "id": "wedge",
+    "position": 9,
+    "kind": "jsx",
+    "filepath": "src/pages/slides/08-wedge.tsx",
+    "title": "The wedge",
+    "description": "Find a credible teardown candidate and decide in ten minutes whether it deserves diligence.",
+    "speakerNotes": "One job done exceptionally well. Resist the temptation to pitch a generic AI real-estate platform — the wedge is the strategy."
+  },
+  {
+    "id": "expansion",
+    "position": 10,
+    "kind": "jsx",
+    "filepath": "src/pages/slides/15-expansion.tsx",
+    "title": "The bigger picture",
+    "description": "The 14 towns were the pilot: the sweep-score-reject-explain engine generalizes to any market and thesis.",
+    "speakerNotes": "This is the vision slide — direction, not a claim. Towns are configuration; the thesis is swappable; labeled investor decisions are the compounding asset. No market-size numbers on purpose."
+  },
+  {
+    "id": "differentiation",
+    "position": 11,
+    "kind": "jsx",
+    "filepath": "src/pages/slides/09-differentiation.tsx",
+    "title": "Differentiation",
+    "description": "Between consumer portals and bulk data tools: owning the moment of decision for a niche.",
+    "speakerNotes": "This is a category comparison, not a feature-by-feature takedown of named competitors — keep it conservative if pressed."
+  },
+  {
+    "id": "roadmap",
+    "position": 12,
+    "kind": "jsx",
+    "filepath": "src/pages/slides/10-roadmap.tsx",
+    "title": "Roadmap",
+    "description": "Three phases sequenced by dependency: trustworthy core, investor workflow, feasibility platform.",
+    "speakerNotes": "No dates promised — phases are ordered by dependency. Phase 1 exists to close the gaps admitted on the next slide."
+  },
+  {
+    "id": "now-vs-next",
+    "position": 13,
+    "kind": "jsx",
+    "filepath": "src/pages/slides/11-now-vs-next.tsx",
+    "title": "Straight talk",
+    "description": "An explicit split between what is live today and what does not exist yet.",
+    "speakerNotes": "This slide buys credibility for everything else. The only usage stated anywhere is the two founding investors; no revenue or external-traction claims are made."
+  },
+  {
+    "id": "risks",
+    "position": 14,
+    "kind": "jsx",
+    "filepath": "src/pages/slides/12-risks.tsx",
+    "title": "Risks",
+    "description": "Data dependency, valuation confidence, niche concentration, copycat risk — each with a mitigation.",
+    "speakerNotes": "Lead with the data-dependency risk; moving to licensed feeds is also the first monetizable milestone."
+  },
+  {
+    "id": "partnership",
+    "position": 15,
+    "kind": "jsx",
+    "filepath": "src/pages/slides/13-partnership.tsx",
+    "title": "The invitation",
+    "description": "A working product and a focused wedge — seeking partners for Phase 1 and candidate business models.",
+    "speakerNotes": "The ask is partnership, not a funding round: licensed data, real accounts, first paying teams. Offer a live demo — the product is running."
+  }
+]

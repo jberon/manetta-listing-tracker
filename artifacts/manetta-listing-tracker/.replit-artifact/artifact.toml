@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Manetta Listing Tracker"
+description = "A New Jersey property opportunity tracker with residential analysis and private commercial buyer searches."
+version = "1.0.0"
+id = "artifacts/manetta-listing-tracker"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22256
+
+[services.development]
+run = "pnpm --filter @workspace/manetta-listing-tracker run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/manetta-listing-tracker", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/manetta-listing-tracker/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22256"
+BASE_PATH = "/"

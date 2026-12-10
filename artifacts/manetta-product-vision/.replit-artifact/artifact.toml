@@ -1,0 +1,28 @@
+kind = "slides"
+previewPath = "/slides/"
+title = "Manetta Listing Tracker — Product Vision"
+description = "A partner/investor-facing product vision deck for Manetta Listing Tracker, an investor-focused tool that finds teardown and value-add properties across 14 New Jersey towns."
+version = "1.0.0"
+id = "artifacts/manetta-product-vision"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/slides" ]
+localPort = 23872
+
+[services.development]
+run = "pnpm run dev"
+
+[services.production]
+build = [ "pnpm", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/manetta-product-vision/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23872"
+BASE_PATH = "/slides/"
