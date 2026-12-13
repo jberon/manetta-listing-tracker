@@ -79,7 +79,7 @@ These product rules apply to every change. They are the design principles in `RE
 - The valuation model exists twice. `shared/valuation-core.ts` and `shared/valuation.ts` are identical in the API server and the web app, so change both copies together.
 - The refresh lock lives in memory. It guards one server process, not several.
 - Do not change the `title` in `lib/api-spec/openapi.yaml`. The generated import paths depend on it.
-- `pnpm run typecheck` passes for the libraries, the API server, the web app, the deck and the scripts. It currently stops on two plugin-type errors in `artifacts/mockup-sandbox/vite.config.ts`, because the lockfile installs two copies of Vite 7.3.6.
+- `pnpm-workspace.yaml` pins `yaml` to one version with an override. That keeps a single copy of Vite installed. Without the pin, the mockup sandbox's type check fails on mismatched plugin types.
 
 ## Pointers
 
