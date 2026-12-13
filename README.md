@@ -79,6 +79,15 @@ These rules are enforced in code and covered by tests:
 4. **Prohibitions override keywords.** If listing text says industrial use is *not* permitted, a matching keyword elsewhere cannot override it.
 5. **Protect API quota.** The app reuses provider results by geographic scope and stops searching more towns as soon as a provider reports a quota or authentication failure.
 
+## How this was built
+
+I'm an AI product leader, not a software engineer. I decided what the tracker should find, how every match has to explain itself and what it must never claim. AI coding agents wrote the code.
+
+- **Rules before features.** The design principles above are the rules the agents had to build to. Each one is enforced in code and covered by tests.
+- **The checks.** Eleven test files with about 120 cases cover the requirement evaluator, the buyer-search service, the provider refresh policy, scheduling, geospatial math, official zoning lookups and commercial listing parsing.
+- **In real use.** The [live app](https://nj-deal-finder.replit.app) tracks for-sale listings across all 14 towns.
+- **The product case.** [`artifacts/manetta-product-vision`](artifacts/manetta-product-vision) is a 15-slide product vision deck that covers the problem, the wedge, the risks and the roadmap.
+
 ## Architecture
 
 ```mermaid
