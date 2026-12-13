@@ -42,7 +42,7 @@ Manetta checks for-sale homes across 14 New Jersey towns every day, scores each 
 - `artifacts/manetta-listing-tracker/src/pages` — dashboard, property, town, insights and buyer-search screens. `src/index.css` holds the theme.
 - `lib/api-spec/openapi.yaml` — the OpenAPI spec. Generated code lands in `lib/api-zod/src/generated` and `lib/api-client-react/src/generated`.
 - `artifacts/manetta-product-vision` — the 15-slide product vision deck.
-- `docs/` — research notes for commercial site candidates.
+- `docs/` — research notes for commercial site candidates. `docs/images` holds the README walkthrough.
 
 ## Architecture decisions
 

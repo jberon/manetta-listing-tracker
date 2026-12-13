@@ -14,7 +14,9 @@ It also includes a **commercial buyer-search screener** for site acquisition. Th
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Drizzle_ORM-4169E1?logo=postgresql&logoColor=white)
 ![pnpm](https://img.shields.io/badge/pnpm-workspaces-F69220?logo=pnpm&logoColor=white)
 
-<img src="artifacts/manetta-product-vision/public/screens/dashboard.jpg" alt="Manetta dashboard showing ranked teardown opportunities" width="900" />
+<img src="docs/images/walkthrough.gif" alt="Walkthrough of Manetta, screen by screen: the ranked dashboard, match reasons with profit estimates, the town filter, the map, a property page with its calculator, town insights, and the AI assistant" width="800" />
+<br/>
+<sub>A 23-second walkthrough of the live app, captured screen by screen.</sub>
 
 </div>
 
@@ -133,7 +135,7 @@ lib/
   api-spec/                OpenAPI specification
   api-zod/                 Zod schemas generated from the spec
   api-client-react/        React Query hooks generated from the spec
-docs/                      Research notes for commercial site candidates
+docs/                      Research notes for commercial site candidates, and the README walkthrough
 scripts/                   Workspace utilities
 ```
 
