@@ -8,12 +8,13 @@ Manetta checks for-sale homes across 14 New Jersey towns every day, scores each 
 - `pnpm --filter @workspace/api-server run dev` — build and start the API server
 - `pnpm --filter @workspace/manetta-listing-tracker run dev` — run the web app
 - `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
-- `pnpm --filter @workspace/scripts exec tsx --test ../artifacts/api-server/src/*.test.ts` — run the 101 API tests
+- `pnpm --filter @workspace/scripts exec tsx --test ../artifacts/api-server/src/*.test.ts` — run the 105 API tests
 - `pnpm --filter @workspace/scripts exec tsx --test ../artifacts/manetta-listing-tracker/src/lib/*.test.ts` — run the 18 web app tests
 - `pnpm run typecheck` — typecheck every package
 - `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
 - Production builds are per app: `pnpm --filter @workspace/api-server run build` and `pnpm --filter @workspace/manetta-listing-tracker run build`. The root `build` script is a placeholder.
 - Required env: `DATABASE_URL` (Postgres connection string), plus `PORT` for every service. The web app also needs `BASE_PATH`.
+- `TEAM_PASSWORD` — the shared password for the team. Every API route except `/api/healthz` and `/api/auth/*` needs the signed cookie that signing in with it sets (`artifacts/api-server/src/teamAuth.ts`). Without it, sign-in is refused and the API stays closed. Changing it signs everyone out.
 - Provider keys: `RAPIDAPI_KEY`, `RENTCAST_API_KEY`, `PARSE_API_KEY`, and `AI_INTEGRATIONS_OPENAI_API_KEY` with `AI_INTEGRATIONS_OPENAI_BASE_URL`. `BUYER_RESEARCH_LEADS_ENABLED` is optional.
 - On Replit the artifact manifests set the ports: API 8080, web app 22256, product vision deck 23872, mockup sandbox 8081.
 

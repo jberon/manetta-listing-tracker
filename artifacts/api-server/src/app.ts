@@ -4,6 +4,8 @@ import pinoHttp from "pino-http";
 import router from "./routes";
 import { logger } from "./lib/logger";
 import { registerRoutes } from "./routes/routes";
+import cookieParser from "cookie-parser";
+import { requireTeam, teamAuthRouter } from "./teamAuth";
 
 declare module "http" {
   interface IncomingMessage {
@@ -43,7 +45,10 @@ app.use(
 );
 app.use(express.urlencoded({ extended: false, limit: "64kb" }));
 
-app.use("/api", router);
+app.use(cookieParser());
+app.use("/api", router); // health check stays public
+app.use("/api/auth", teamAuthRouter());
+app.use("/api", requireTeam); // every route below needs the team password
 void registerRoutes(app);
 
 export default app;
