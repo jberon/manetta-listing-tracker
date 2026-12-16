@@ -11,6 +11,7 @@ import TownDetail from "@/pages/town-detail";
 import TownInsights from "@/pages/town-insights";
 import NotFound from "@/pages/not-found";
 import { AiChat } from "@/components/ai-chat";
+import { TeamGate } from "@/components/team-gate";
 
 function Router() {
   return (
@@ -32,10 +33,12 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <Toaster />
-        <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
-          <Router />
-        </WouterRouter>
-        <AiChat />
+        <TeamGate>
+          <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
+            <Router />
+          </WouterRouter>
+          <AiChat />
+        </TeamGate>
       </TooltipProvider>
     </QueryClientProvider>
   );
